@@ -1,0 +1,9 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Isometric Cube Shape representing Structure and Resilience -->
+  <path d="M50 15L85 35V75L50 95L15 75V35L50 15Z" fill="#FF8C00" /> <!-- Main Orange -->
+  <path d="M50 15L85 35L50 55L15 35L50 15Z" fill="#FFA500" /> <!-- Lighter Top -->
+  <path d="M50 55V95L85 75V35L50 55Z" fill="#E67E00" /> <!-- Darker Right -->
+  <!-- Inner Detail for "Risk" representation -->
+  <rect x="42" y="35" width="16" height="30" fill="white" fill-opacity="0.8" />
+  <path d="M50 40V60M42 50H58" stroke="white" stroke-width="2" />
+</svg>

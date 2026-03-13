@@ -1,0 +1,14 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon Section -->
+  <g transform="translate(0, 0)">
+    <path d="M50 15L85 35V75L50 95L15 75V35L50 15Z" fill="#FF8C00" />
+    <path d="M50 15L85 35L50 55L15 35L50 15Z" fill="#FFA500" />
+    <path d="M50 55V95L85 75V35L50 55Z" fill="#E67E00" />
+    <rect x="42" y="35" width="16" height="30" fill="white" fill-opacity="0.8" />
+    <path d="M50 40V60M42 50H58" stroke="white" stroke-width="2" />
+  </g>
+
+  <!-- Text Section -->
+  <text x="110" y="55" fill="black" style="font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: bold; font-size: 24px;">INSTITUTE OF</text>
+  <text x="110" y="80" fill="#FF8C00" style="font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: bold; font-size: 24px;">DIGITAL RISK</text>
+</svg>
